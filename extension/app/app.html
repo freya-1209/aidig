@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AIDIG — Demand Digger</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="28" height="28" />
+    <h1>AIDIG</h1>
+    <form id="search-form">
+      <input id="keyword" type="text" placeholder="Enter a keyword to dig real demand from Reddit…" autocomplete="off" />
+      <button type="submit">Dig</button>
+    </form>
+  </header>
+
+  <main id="main" hidden>
+    <section id="score-card">
+      <div id="score-dial">
+        <span id="score-value">–</span>
+        <span class="score-label">Opportunity Score</span>
+      </div>
+      <div id="score-breakdown">
+        <div class="metric">
+          <div class="metric-head"><span>Discussion Volume</span><span class="metric-num" id="m-volume"></span></div>
+          <div class="bar"><div class="bar-fill" id="b-volume"></div></div>
+          <p class="metric-hint" id="h-volume"></p>
+        </div>
+        <div class="metric">
+          <div class="metric-head"><span>Growth Trend</span><span class="metric-num" id="m-growth"></span></div>
+          <div class="bar"><div class="bar-fill" id="b-growth"></div></div>
+          <p class="metric-hint" id="h-growth"></p>
+        </div>
+        <div class="metric">
+          <div class="metric-head"><span>Pain Signals</span><span class="metric-num" id="m-pain"></span></div>
+          <div class="bar"><div class="bar-fill" id="b-pain"></div></div>
+          <p class="metric-hint" id="h-pain"></p>
+        </div>
+      </div>
+      <div id="actions">
+        <button id="fav-btn" type="button">☆ Save opportunity</button>
+        <a id="trends-link" target="_blank" rel="noopener">📈 Open in Google Trends</a>
+        <a id="reddit-link" target="_blank" rel="noopener">💬 View all on Reddit</a>
+      </div>
+    </section>
+
+    <section id="trends-card">
+      <div class="trends-head">
+        <h2>Google Trends Validation <span class="muted">(past 12 months, weekly)</span></h2>
+        <span id="trends-change"></span>
+      </div>
+      <div id="trends-body">
+        <span id="trends-status">Fetching Trends data…</span>
+      </div>
+    </section>
+
+    <section id="posts-section">
+      <h2>Related Discussions <span id="post-count"></span></h2>
+      <ul id="post-list"></ul>
+    </section>
+  </main>
+
+  <div id="status" class="status"></div>
+
+  <script src="../shared.js"></script>
+  <script src="trends.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

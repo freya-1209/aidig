@@ -1,0 +1,11 @@
+# test browser profiles
+.chrome-test/
+.edge-test/
+
+# python
+__pycache__/
+*.pyc
+
+# misc
+*.zip
+screenshot_*.png

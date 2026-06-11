@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="20" height="20" />
+    <h1>AIDIG</h1>
+  </header>
+
+  <form id="search-form">
+    <input id="keyword" type="text" placeholder="Enter a keyword to dig…" autocomplete="off" autofocus />
+    <button type="submit">Dig</button>
+  </form>
+
+  <section id="fav-section" hidden>
+    <div class="section-head"><span>★ Saved opportunities</span></div>
+    <ul id="fav-list"></ul>
+  </section>
+
+  <section id="history-section" hidden>
+    <div class="section-head">
+      <span>Recent digs</span>
+      <button id="clear-history" type="button">Clear</button>
+    </div>
+    <ul id="history-list"></ul>
+  </section>
+
+  <script src="../shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
